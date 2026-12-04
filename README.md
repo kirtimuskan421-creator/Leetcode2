@@ -38,11 +38,13 @@
 | ------- |
 | [0001-two-sum](https://github.com/kirtimuskan421-creator/Leetcode2/tree/master/0001-two-sum) |
 | [0905-sort-array-by-parity](https://github.com/kirtimuskan421-creator/Leetcode2/tree/master/0905-sort-array-by-parity) |
+| [2200-find-all-k-distant-indices-in-an-array](https://github.com/kirtimuskan421-creator/Leetcode2/tree/master/2200-find-all-k-distant-indices-in-an-array) |
 | [2460-apply-operations-to-an-array](https://github.com/kirtimuskan421-creator/Leetcode2/tree/master/2460-apply-operations-to-an-array) |
 ## Two Pointers
 |  |
 | ------- |
 | [0905-sort-array-by-parity](https://github.com/kirtimuskan421-creator/Leetcode2/tree/master/0905-sort-array-by-parity) |
+| [2200-find-all-k-distant-indices-in-an-array](https://github.com/kirtimuskan421-creator/Leetcode2/tree/master/2200-find-all-k-distant-indices-in-an-array) |
 | [2460-apply-operations-to-an-array](https://github.com/kirtimuskan421-creator/Leetcode2/tree/master/2460-apply-operations-to-an-array) |
 ## Simulation
 |  |
