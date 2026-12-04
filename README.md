@@ -36,13 +36,19 @@
 ## Array
 |  |
 | ------- |
+| [0905-sort-array-by-parity](https://github.com/kirtimuskan421-creator/Leetcode2/tree/master/0905-sort-array-by-parity) |
 | [2460-apply-operations-to-an-array](https://github.com/kirtimuskan421-creator/Leetcode2/tree/master/2460-apply-operations-to-an-array) |
 ## Two Pointers
 |  |
 | ------- |
+| [0905-sort-array-by-parity](https://github.com/kirtimuskan421-creator/Leetcode2/tree/master/0905-sort-array-by-parity) |
 | [2460-apply-operations-to-an-array](https://github.com/kirtimuskan421-creator/Leetcode2/tree/master/2460-apply-operations-to-an-array) |
 ## Simulation
 |  |
 | ------- |
 | [2460-apply-operations-to-an-array](https://github.com/kirtimuskan421-creator/Leetcode2/tree/master/2460-apply-operations-to-an-array) |
+## Sorting
+|  |
+| ------- |
+| [0905-sort-array-by-parity](https://github.com/kirtimuskan421-creator/Leetcode2/tree/master/0905-sort-array-by-parity) |
 <!---LeetCode Topics End-->
